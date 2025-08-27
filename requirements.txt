@@ -1,0 +1,8 @@
+fastapi 
+uvicorn 
+fbrefdata 
+statsbombpy 
+mplsoccer 
+pandas 
+numpy 
+pydantic
